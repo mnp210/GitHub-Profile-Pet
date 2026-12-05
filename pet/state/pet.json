@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generation": 94,
+  "generation": 95,
   "name": "Shadow Claw",
   "species": "cat",
   "level": 5,
@@ -8,15 +8,15 @@
   "maxExp": 500,
   "energy": 100,
   "energyAccumulator": 0,
-  "hunger": 41,
-  "hungerDecayAccumulator": 0.450633,
+  "hunger": 39,
+  "hungerDecayAccumulator": 0.8886143,
   "happiness": 40,
   "happinessDecayAccumulator": 0,
   "mood": "Focused",
   "evolutionStage": "Juvenile",
   "lastInteractionTime": "2026-11-27T09:52:13.533Z",
-  "lastOfflineResolutionTime": "2026-12-04T17:28:26.330Z",
-  "lastSimulatedAt": "2026-12-04T17:28:26.330Z",
+  "lastOfflineResolutionTime": "2026-12-05T00:14:46.143Z",
+  "lastSimulatedAt": "2026-12-05T00:14:46.143Z",
   "lastWelcomeBonusClaimedAt": null,
-  "updatedAt": "2026-12-04T17:28:26.330Z"
+  "updatedAt": "2026-12-05T00:14:46.143Z"
 }
