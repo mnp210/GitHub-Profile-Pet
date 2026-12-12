@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generation": 105,
+  "generation": 106,
   "name": "Shadow Claw",
   "species": "cat",
   "level": 5,
@@ -15,8 +15,8 @@
   "mood": "Curious",
   "evolutionStage": "Juvenile",
   "lastInteractionTime": "2026-11-27T09:52:13.533Z",
-  "lastOfflineResolutionTime": "2026-12-11T00:45:12.960Z",
-  "lastSimulatedAt": "2026-12-11T00:45:12.960Z",
+  "lastOfflineResolutionTime": "2026-12-12T08:28:47.217Z",
+  "lastSimulatedAt": "2026-12-12T08:28:47.217Z",
   "lastWelcomeBonusClaimedAt": null,
-  "updatedAt": "2026-12-11T00:45:12.960Z"
+  "updatedAt": "2026-12-12T08:28:47.217Z"
 }
