@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generation": 117,
+  "generation": 118,
   "ownerDatabaseId": 298821706,
   "ownerLogin": "mnp210",
   "installationBaseline": {
@@ -45,7 +45,8 @@
     "2026-12-16": 0,
     "2026-12-17": 0,
     "2026-12-18": 0,
-    "2026-12-19": 0
+    "2026-12-19": 0,
+    "2026-12-20": 1
   },
   "dailyRewardOrdinal": {
     "2026-11-17": 0,
@@ -80,13 +81,14 @@
     "2026-12-16": 0,
     "2026-12-17": 0,
     "2026-12-18": 0,
-    "2026-12-19": 0
+    "2026-12-19": 0,
+    "2026-12-20": 1
   },
   "lastSyncReceipt": {
-    "timestamp": "2026-12-19T21:44:37.760Z",
+    "timestamp": "2026-12-20T20:19:55.740Z",
     "status": "success",
-    "incrementsProcessed": 0,
-    "notes": "Reconciled 2 snapshot(s). Observed delta: 0. Evaluated: 0."
+    "incrementsProcessed": 1,
+    "notes": "Reconciled 2 snapshot(s). Observed delta: 1. Evaluated: 1."
   },
   "dailyAccruedXp": {
     "2026-11-18": 105,
@@ -97,7 +99,8 @@
     "2026-11-26": 85,
     "2026-11-27": 90,
     "2026-12-14": 60,
-    "2026-12-15": 40
+    "2026-12-15": 40,
+    "2026-12-20": 25
   },
   "hourlyIncrementUsage": {
     "2026-11-19T03": 4,
@@ -163,7 +166,8 @@
     "2026-12-17T07": 0,
     "2026-12-17T15": 0,
     "2026-12-18T18": 0,
-    "2026-12-19T21": 0
+    "2026-12-19T21": 0,
+    "2026-12-20T20": 1
   },
   "hourlySliceUsage": {},
   "monotonicPublicHwm": 22,
@@ -1343,6 +1347,18 @@
       "rewardedSatiety": 5,
       "expiryAt": "2026-12-17T00:00:00.000Z",
       "evaluatedAt": "2026-12-15T17:04:47.912Z"
+    },
+    {
+      "sliceId": "slice_2026-12-20_ord_1",
+      "syncDate": "2026-12-20",
+      "dailyOrdinal": 1,
+      "discoveredAt": "2026-12-20T20:19:55.740Z",
+      "units": 1,
+      "status": "rewarded",
+      "rewardedXp": 25,
+      "rewardedSatiety": 10,
+      "expiryAt": "2026-12-22T00:00:00.000Z",
+      "evaluatedAt": "2026-12-20T20:19:55.740Z"
     }
   ],
   "monthlyHistoricalSummary": []
