@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generation": 123,
+  "generation": 124,
   "ownerDatabaseId": 298821706,
   "ownerLogin": "mnp210",
   "installationBaseline": {
@@ -48,7 +48,7 @@
     "2026-12-19": 0,
     "2026-12-20": 1,
     "2026-12-21": 9,
-    "2026-12-22": 0
+    "2026-12-22": 2
   },
   "dailyRewardOrdinal": {
     "2026-11-17": 0,
@@ -86,13 +86,13 @@
     "2026-12-19": 0,
     "2026-12-20": 1,
     "2026-12-21": 9,
-    "2026-12-22": 0
+    "2026-12-22": 2
   },
   "lastSyncReceipt": {
-    "timestamp": "2026-12-22T04:21:31.033Z",
+    "timestamp": "2026-12-22T12:10:31.692Z",
     "status": "success",
-    "incrementsProcessed": 0,
-    "notes": "Reconciled 2 snapshot(s). Observed delta: 0. Evaluated: 0."
+    "incrementsProcessed": 2,
+    "notes": "Reconciled 2 snapshot(s). Observed delta: 2. Evaluated: 2."
   },
   "dailyAccruedXp": {
     "2026-11-18": 105,
@@ -105,7 +105,8 @@
     "2026-12-14": 60,
     "2026-12-15": 40,
     "2026-12-20": 25,
-    "2026-12-21": 80
+    "2026-12-21": 80,
+    "2026-12-22": 40
   },
   "hourlyIncrementUsage": {
     "2026-11-19T03": 4,
@@ -177,7 +178,8 @@
     "2026-12-21T06": 5,
     "2026-12-21T16": 4,
     "2026-12-21T23": 0,
-    "2026-12-22T04": 0
+    "2026-12-22T04": 0,
+    "2026-12-22T12": 2
   },
   "hourlySliceUsage": {},
   "monotonicPublicHwm": 22,
@@ -1477,6 +1479,30 @@
       "rewardedSatiety": 1,
       "expiryAt": "2026-12-23T00:00:00.000Z",
       "evaluatedAt": "2026-12-21T16:19:25.147Z"
+    },
+    {
+      "sliceId": "slice_2026-12-22_ord_1",
+      "syncDate": "2026-12-22",
+      "dailyOrdinal": 1,
+      "discoveredAt": "2026-12-22T12:10:31.692Z",
+      "units": 1,
+      "status": "rewarded",
+      "rewardedXp": 25,
+      "rewardedSatiety": 10,
+      "expiryAt": "2026-12-24T00:00:00.000Z",
+      "evaluatedAt": "2026-12-22T12:10:31.692Z"
+    },
+    {
+      "sliceId": "slice_2026-12-22_ord_2",
+      "syncDate": "2026-12-22",
+      "dailyOrdinal": 2,
+      "discoveredAt": "2026-12-22T12:10:31.692Z",
+      "units": 1,
+      "status": "rewarded",
+      "rewardedXp": 15,
+      "rewardedSatiety": 5,
+      "expiryAt": "2026-12-24T00:00:00.000Z",
+      "evaluatedAt": "2026-12-22T12:10:31.692Z"
     }
   ],
   "monthlyHistoricalSummary": []
